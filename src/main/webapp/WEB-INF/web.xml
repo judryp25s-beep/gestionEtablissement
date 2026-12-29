@@ -15,4 +15,15 @@
         <url-pattern>/enseignant</url-pattern>
     </servlet-mapping>
 
+
+    <servlet>
+        <servlet-name>eleve</servlet-name>
+        <servlet-class>servlet.EleveServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>eleve</servlet-name>
+        <url-pattern>/eleve</url-pattern>
+    </servlet-mapping>
+
 </web-app>
