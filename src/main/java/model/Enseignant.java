@@ -135,9 +135,8 @@ public class Enseignant extends Personne {
     }
 
     private void initEnseignant(ResultSet rs) throws Exception {
-        super.init(rs);
-        setIdPersonne(rs.getString("id_personne"));
-        setIdEnseignant(rs.getString("id_enseignant"));
+        this.initPersonne(rs);
+        this.setIdEnseignant(rs.getString("id_enseignant"));
     }
 
     public String getIdEnseignant() {

@@ -62,7 +62,8 @@ public class Personne {
         }
     }
 
-    public void init(ResultSet rs) throws Exception {
+    public void initPersonne(ResultSet rs) throws Exception {
+        this.setIdPersonne(rs.getString("id_personne"));
         this.setNom(rs.getString("nom"));
         this.setPrenom(rs.getString("prenom"));
         this.setLieuNaiss(rs.getString("lieunaiss"));
